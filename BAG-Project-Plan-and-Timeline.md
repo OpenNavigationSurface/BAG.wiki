@@ -43,4 +43,4 @@
     * Due: Jan 1, 2020
 1. Complete testing and documentation
     * Tasks: 10, 11
-    * Due: Feb 1, 2020
+    * Due: Feb 28, 2020
