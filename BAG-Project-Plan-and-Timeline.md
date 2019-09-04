@@ -29,18 +29,18 @@
 
 
 # Timeline
-1. Implement Raster support
+1. [Implement Raster support](https://github.com/OpenNavigationSurface/BAG/milestone/2)
     * Tasks: 1, 2, 5
     * Due: Oct 1, 2019
-1. Implement the new Metadata layers
+1. [Implement the new Metadata layers](https://github.com/OpenNavigationSurface/BAG/milestone/3)
     * Tasks: 3, 6
     * Due: Nov 1, 2019
-1. Implement VR support
+1. [Implement VR support](https://github.com/OpenNavigationSurface/BAG/milestone/4)
     * Tasks: 7, 8
     * Due: Dec 1, 2019
-1. Complete alternate API
+1. [Complete alternate API](https://github.com/OpenNavigationSurface/BAG/milestone/5)
     * Tasks: 4, 9
-    * Due: Jan 1, 2020
-1. Complete testing and documentation
+    * Due: Jan 15, 2020
+1. [Complete testing and documentation](https://github.com/OpenNavigationSurface/BAG/milestone/6)
     * Tasks: 10, 11
     * Due: Feb 28, 2020
