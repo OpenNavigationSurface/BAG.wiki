@@ -7,3 +7,5 @@ The current release is available for general download from the ONSWG web site at
 The BAG structure is taken to be as defined by the Format Specification Document (FSD) and the corresponding baseline release of the source code.  In the case of a conflict between the FSD and the source code, precedence is given to the source code as the reference structure definition.
 
 Section 8 details the process for reporting deficiencies identified by the user community, and for requesting extensions or enhancements to the format.  Feedback and contributions from the community to improve the BAG format are encouraged. Feedback can take the form of issue reports and/or provision of implementations of actual changes to either the BAG software library or the BAG documentation.
+
+## [Next: How to Apply for an Extension/Bug Fix](https://github.com/OpenNavigationSurface/BAG/wiki/FSD-Extensions)
