@@ -276,3 +276,5 @@ As convenience for the user who does not want to get into the details of the DSS
 ## Error Codes and Reporting
 
 All routines from bag.h return error codes from the ``bagError`` enumerated type, which is split into sections corresponding to the components of the library.  Human-readable errors messages are available by passing the error code as an argument to ``bagGetErrorString()``.
+
+## [Next: BAG Architecture Review Board](https://github.com/OpenNavigationSurface/BAG/wiki/FSD-BAGARB)
