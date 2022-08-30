@@ -35,4 +35,4 @@ A suitable test case should also be included, if possible, that allows the probl
 
 If a fix for the problem is known, it should be included with the initial submission.  Please note that the conditions on distribution, adaptation and re-use of source code in Section 8.2 apply to any source code submitted as a potential fix.
 
-[Next: Glossary of Acronyms](https://github.com/OpenNavigationSurface/BAG/wiki/FSD-Glossary)
+## [Next: Glossary of Acronyms](https://github.com/OpenNavigationSurface/BAG/wiki/FSD-Glossary)
