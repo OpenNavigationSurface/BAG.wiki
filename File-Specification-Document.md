@@ -73,4 +73,4 @@ This release of the library supports, and has been tested on, Windows 7, Mac OS 
 
 It is the intent of the ONSWG to support as many other Unix-like platforms as possible in future releases.
 
-# [Next: Overview of the BAG Structure](https://github.com/OpenNavigationSurface/BAG/wiki/FSD-BAGStructure)
+## [Next: Overview of the BAG Structure](https://github.com/OpenNavigationSurface/BAG/wiki/FSD-BAGStructure)
