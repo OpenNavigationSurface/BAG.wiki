@@ -165,3 +165,5 @@ Table 4 defines the metadata items used with in the BAG library.  These items mu
 | list_series | Unsigned Integer 16 | index number indicating the item in the metadata that describes the modifications |
 
 **Table 8: Definition of contents of the BAG tracking list item.**
+
+[Next: Axiomatic Definitions](https://github.com/OpenNavigationSurface/BAG/wiki/FSD-AxiomaticDefs)
