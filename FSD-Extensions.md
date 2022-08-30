@@ -34,3 +34,5 @@ Requests for a Bug Fix should include a full description of the problem, with as
 A suitable test case should also be included, if possible, that allows the problem to be exercised.  Do not send binary data attachments to the e-mail list in the first instance, since this list is distributed widely.  If required, a member of the BAG-ARB will request supporting data by other means.
 
 If a fix for the problem is known, it should be included with the initial submission.  Please note that the conditions on distribution, adaptation and re-use of source code in Section 8.2 apply to any source code submitted as a potential fix.
+
+[Next: Glossary of Acronyms](https://github.com/OpenNavigationSurface/BAG/wiki/FSD-Glossary)
