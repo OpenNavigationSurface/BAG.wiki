@@ -187,3 +187,5 @@ The BAG DS information shall be maintained in a certification block of length 10
 ![BAG Digital Signature Block](fig7-BAGSignatureStructureBlock.png)
 
 **Figure 7: Structure of the BAG Digital Signature Scheme certification block.**
+
+## [Next: Encapsulation](https://github.com/OpenNavigationSurface/BAG/wiki/FSD-Encapsulation)
