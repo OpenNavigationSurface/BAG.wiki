@@ -25,3 +25,5 @@
 [12] Deblier, R. (2004) BeeCrypt API Documentation ([online](http://beecrypt.sourceforge.net/doxygen/c/index.html)). 
 
 [13] NGA Geographic Translator documentation ([online](http://earth-info.nga.mil/GandG/geotrans/)).
+
+## [Next: Appendix A](https://github.com/OpenNavigationSurface/BAG/wiki/FSD-Appendices)
