@@ -24,3 +24,5 @@
 | XML | eXtensible Markup Language |
 
 **Table 10: Glossary of Acronyms**
+
+## [Next: References](https://github.com/OpenNavigationSurface/BAG/wiki/FSD-References)
